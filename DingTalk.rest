@@ -17,22 +17,13 @@ Example
     $ pytest --ding_access_token=token --ding_secret=secret
 
 
-All kind of problems:
+Report example:
 
-.. image:: https://raw.githubusercontent.com/pytest-dev/pytest-messenger/master/img/failed.png
-
-Passed test:
-
-.. image:: https://raw.githubusercontent.com/pytest-dev/pytest-messenger/master/img/success.png
+.. image:: https://raw.githubusercontent.com/pytest-dev/pytest-messenger/master/img/ding_result.png
 
 
-----
 
-$ pytest tests --slack_hook=https://hooks.slack.com/services/... --slack_channel=test_report_channel --slack_username="Regression testing results"  --slack_report_link=http://any_address
 
-Passed test with link:
-
-.. image:: https://raw.githubusercontent.com/pytest-dev/pytest-messenger/master/img/success_link.png
 
 .. _`dingtalk hook`: https://www.alibabacloud.com/help/doc-detail/52872.htm
 
