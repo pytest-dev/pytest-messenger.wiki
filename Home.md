@@ -1,1 +1,1 @@
-Welcome to the pytest-slack wiki!
+Welcome to the pytest-messenger wiki!
